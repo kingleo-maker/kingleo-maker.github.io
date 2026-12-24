@@ -102,6 +102,14 @@ footer{text-align:center;padding:25px;opacity:.5;font-size:13px;border-top:1px s
   <p class="section-tag">— FEATURED PROJECTS</p>
   <h2 class="title">My Latest <span>Work</span></h2>
   <p style="opacity:.7;max-width:600px;line-height:1.6;margin-top:5px">I focus on building real, working products — not just designs. Check out my live projects below.</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 25px">
+  <button onclick="filterProjects('all', this)" class="filter-btn" style="background:#f5a623;color:#000;border:none;padding:8px 18px;border-radius:20px;font-weight:700;cursor:pointer">All Projects</button>
+  <button onclick="filterProjects('fintech', this)" class="filter-btn" style="background:#1a1a1a;color:#fff;border:1px solid #333;padding:8px 18px;border-radius:20px;font-weight:700;cursor:pointer">👑 Fintech</button>
+  <button onclick="filterProjects('forex', this)" class="filter-btn" style="background:#1a1a1a;color:#fff;border:1px solid #333;padding:8px 18px;border-radius:20px;font-weight:700;cursor:pointer">📈 Forex</button>
+  <button onclick="filterProjects('crypto', this)" class="filter-btn" style="background:#1a1a1a;color:#fff;border:1px solid #333;padding:8px 18px;border-radius:20px;font-weight:700;cursor:pointer">💰 Crypto</button>
+  <button onclick="filterProjects('food', this)" class="filter-btn" style="background:#1a1a1a;color:#fff;border:1px solid #333;padding:8px 18px;border-radius:20px;font-weight:700;cursor:pointer">🥗 Food</button>
+  <button onclick="filterProjects('realestate', this)" class="filter-btn" style="background:#1a1a1a;color:#fff;border:1px solid #333;padding:8px 18px;border-radius:20px;font-weight:700;cursor:pointer">🏠 Real Estate</button>
+</div>
   <div class="grid">
     <div class="card project" data-category="forex fintech" style="border:1px solid #f5a623;max-width:520px">
       <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" alt="Crystal Forex">
